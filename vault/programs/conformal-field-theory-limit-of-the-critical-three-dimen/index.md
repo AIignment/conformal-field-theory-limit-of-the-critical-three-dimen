@@ -25,8 +25,10 @@ Prove that the scaling limit of the critical three-dimensional Ising model exist
 
 ## Steps
 
+- [[programs/conformal-field-theory-limit-of-the-critical-three-dimen/frt_2d0bd16e7be9|Push the frontier: Conformal Field Theory Limit of the Critical Three-Dimensional Ising Model]] `verified` · w60
 - [[programs/conformal-field-theory-limit-of-the-critical-three-dimen/pm-038-formalize|Formalize Conformal Field Theory Limit of the Critical Three-Dimensional Ising Model in Lean 4]] `verifying` · w20
 - [[programs/conformal-field-theory-limit-of-the-critical-three-dimen/pm-038-frontier|Map barriers, subcases & attack frontier for Conformal Field Theory Limit of the Critical Three-Dimensional Ising Model]] `open` · w30
+- [[programs/conformal-field-theory-limit-of-the-critical-three-dimen/task_3bcbf460f44adf9e|Show that exact cubic symmetry and scale invariance do not force rotations]] `verified` · w10
 
 <!-- agihome:end -->
 
